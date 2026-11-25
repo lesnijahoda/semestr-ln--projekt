@@ -1,4 +1,5 @@
 ---
+import { withBase } from "../../utils/url";
 import MainLayout from "../../layouts/MainLayout.astro";
 import games from "../../data/games.json";
 import "../../styles/pages.css";
@@ -21,13 +22,13 @@ const { game } = Astro.props;
 >
   <main>
     <article class="game-detail">
-      <a class="game-detail__back" href="/hry/"> ← Zpět do katalogu </a>
+      <a class="game-detail__back" href={withBase("/hry/")}> ← Zpět do katalogu </a>
 
       <div class="game-detail__layout">
         <div class="game-detail__visual">
           <img
             class="game-detail__image"
-            src={game.image}
+            src={withBase(game.image)}
             alt={`Obrázek ze hry ${game.title}`}
           />
         </div>

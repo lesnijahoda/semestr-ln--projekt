@@ -1,4 +1,5 @@
 ---
+import { withBase } from "../../utils/url";
 import MainLayout from "../../layouts/MainLayout.astro";
 import articles from "../../data/articles.json";
 
@@ -21,7 +22,7 @@ const { article } = Astro.props;
     <section class="article-hero">
       <img
         class="article-hero__image"
-        src={article.image}
+        src={withBase(article.image)}
         alt=""
         fetchpriority="high"
       />
@@ -54,7 +55,7 @@ const { article } = Astro.props;
         ))
       }
 
-      <a class="article-detail__back" href="/clanky/"> ← Zpět na články </a>
+      <a class="article-detail__back" href={withBase("/clanky/")}> ← Zpět na články </a>
     </article>
   </main>
 </MainLayout>

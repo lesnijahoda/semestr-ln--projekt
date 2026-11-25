@@ -1,5 +1,5 @@
-
 ---
+import { withBase } from "../utils/url";
 import MainLayout from "../layouts/MainLayout.astro";
 import games from "../data/games.json";
 import GameCard from "../components/GameCard.astro";
@@ -20,7 +20,7 @@ import GameCard from "../components/GameCard.astro";
         Nezávislé recenze, herní novinky a doporučení pro další dobrodružství.
       </p>
 
-      <a class="hero__button" href="/hry/">Prozkoumat hry</a>
+      <a class="hero__button" href={withBase("/hry/")}>Prozkoumat hry</a>
     </section>
 
     <section class="featured-games" aria-labelledby="featured-title">
@@ -30,7 +30,7 @@ import GameCard from "../components/GameCard.astro";
           <h2 id="featured-title">Hry, které doporučujeme</h2>
         </div>
 
-        <a href="/hry/">Všechny hry →</a>
+        <a href={withBase("/hry/")}>Všechny hry →</a>
       </div>
 
       
@@ -50,7 +50,7 @@ import GameCard from "../components/GameCard.astro";
         Pomáháme ti vybírat hry, které stojí za tvůj čas — od velkých
         dobrodružství až po malé nezávislé projekty.
       </p>
-      <a href="/clanky/">Přečíst herní články →</a>
+      <a href={withBase("/clanky/")}>Přečíst herní články →</a>
     </section>
   </main>
 

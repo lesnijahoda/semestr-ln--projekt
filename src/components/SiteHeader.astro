@@ -1,9 +1,10 @@
 ---
+import { withBase } from "../utils/url";
 const { currentPage = "" } = Astro.props;
 ---
 
 <header class="site-header">
-  <a class="site-logo" href="/" aria-label="LevelUp — úvodní stránka">
+  <a class="site-logo" href={withBase("/")} aria-label="LevelUp — úvodní stránka">
     Level<span>Up</span>
   </a>
 
@@ -21,20 +22,20 @@ const { currentPage = "" } = Astro.props;
   </button>
 
   <nav class="main-nav" id="main-navigation" aria-label="Hlavní navigace">
-    <a href="/" aria-current={currentPage === "home" ? "page" : undefined}>
+    <a href={withBase("/")} aria-current={currentPage === "home" ? "page" : undefined}>
       Domů
     </a>
-    <a href="/hry/" aria-current={currentPage === "games" ? "page" : undefined}>
+    <a href={withBase("/hry/")} aria-current={currentPage === "games" ? "page" : undefined}>
       Hry
     </a>
     <a
-      href="/clanky/"
+      href={withBase("/clanky/")}
       aria-current={currentPage === "articles" ? "page" : undefined}
     >
       Články
     </a>
     <a
-      href="/o-projektu/"
+      href={withBase("/o-projektu/")}
       aria-current={currentPage === "about" ? "page" : undefined}
     >
       O projektu

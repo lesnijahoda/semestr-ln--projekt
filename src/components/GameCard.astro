@@ -1,5 +1,5 @@
-
 ---
+import { withBase } from "../utils/url";
 import RatingBadge from "./RatingBadge.astro";
 import GenreTag from "./GenreTag.astro";
 const { game } = Astro.props;
@@ -9,7 +9,7 @@ const { game } = Astro.props;
   <div class="game-card__visual">
     
     <img
-    src={game.image}
+    src={withBase(game.image)}
     alt={`Obrázek ze hry ${game.title}`}
     loading="lazy"
     /> 
@@ -28,7 +28,7 @@ const { game } = Astro.props;
     <div class="game-card__footer">
      <RatingBadge rating={game.rating} />
 
-      <a href={`/hry/${game.slug}/`}>
+      <a href={withBase(`/hry/${game.slug}/`)}>
         Detail hry
       </a>
     </div>

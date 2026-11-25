@@ -1,6 +1,9 @@
+---
+import { withBase } from "../utils/url";
+---
 
 <footer class="site-footer">
-    <a class="site-logo" href="/" aria-label="LevelUp — úvodní stránka">Level<span>Up</span></a>
+    <a class="site-logo" href={withBase("/")} aria-label="LevelUp — úvodní stránka">Level<span>Up</span></a>
 
     <p>© 2026 LevelUp — školní projekt herního magazínu.</p>
   </footer>
