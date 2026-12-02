@@ -11,7 +11,7 @@
     "gameMode": "Pro jednoho hráče",
     "platforms": ["PC", "PlayStation 5", "Xbox Series X/S"],
     "description": "Pokračování historického RPG zavádí Jindřicha do dalšího dobrodružství ve středověkých Čechách.",
-    "image": "/images/games/kingdom-come-deliverance-2.jpeg"
+    "image": "/images/games/kingdom-come-deliverance-2.webp"
   },
   {
     "slug": "monster-hunter-wilds",
@@ -24,7 +24,7 @@
     "gameMode": "Pro jednoho hráče i multiplayer",
     "platforms": ["PC", "PlayStation 5", "Xbox Series X/S", "Nintendo Switch 2"],
     "description": "Vydej se do nebezpečné divočiny, lov obří monstra a vyráběj vybavení z ukořistěných surovin.",
-    "image": "/images/games/monster-hunter-wilds.jpeg"
+    "image": "/images/games/monster-hunter-wilds.webp"
   },
   {
     "slug": "clair-obscur-expedition-33",
@@ -37,7 +37,7 @@
     "gameMode": "Pro jednoho hráče",
     "platforms": ["PC", "PlayStation 5", "Xbox Series X/S"],
     "description": "Temná fantasy výprava s originálním soubojovým systémem a příběhem o boji proti času.",
-    "image": "/images/games/clair-obscur-expedition-33.jpeg"
+    "image": "/images/games/clair-obscur-expedition-33.webp"
   },
   {
     "slug": "doom-the-dark-ages",
@@ -50,7 +50,7 @@
     "gameMode": "Pro jednoho hráče",
     "platforms": ["PC", "PlayStation 5", "Xbox Series X/S"],
     "description": "Staň se Doom Slayerem v brutální akční řežbě, která kombinuje futuristické zbraně se středověkou tematikou.",
-    "image": "/images/games/doom-the-dark-ages.jpeg"
+    "image": "/images/games/doom-the-dark-ages.webp"
   },
   {
     "slug": "assassins-creed-shadows",
@@ -63,7 +63,7 @@
     "gameMode": "Pro jednoho hráče",
     "platforms": ["PC", "PlayStation 5", "Xbox Series X/S", "Mac"],
     "description": "Prozkoumej feudální Japonsko a zažij příběh dvou hrdinů s odlišným stylem boje a plížení.",
-    "image": "/images/games/assassins-creed-shadows.jpeg"
+    "image": "/images/games/assassins-creed-shadows.webp"
   },
   {
     "slug": "ghost-of-yotei",
@@ -76,7 +76,7 @@
     "gameMode": "Pro jednoho hráče",
     "platforms": ["PlayStation 5"],
     "description": "Vydej se do japonské krajiny na cestu za pomstou plnou soubojů, průzkumu a filmových momentů.",
-    "image": "/images/games/ghost-of-yotei.jpeg"
+    "image": "/images/games/ghost-of-yotei.webp"
   },
   {
     "slug": "death-stranding-2",
@@ -89,7 +89,7 @@
     "gameMode": "Pro jednoho hráče",
     "platforms": ["PlayStation 5", "PC"],
     "description": "V pokračování netradičního dobrodružství se Sam vydává na další cestu světem, který se snaží znovu spojit.",
-    "image": "/images/games/death-stranding-2.jpeg"
+    "image": "/images/games/death-stranding-2.webp"
   },
   {
     "slug": "hades-2",
@@ -102,7 +102,7 @@
     "gameMode": "Pro jednoho hráče",
     "platforms": ["PC", "Nintendo Switch", "Nintendo Switch 2"],
     "description": "Bojuj s nepřáteli v rychlých soubojích, využívej magii a opakovaně se vydávej do mytologického podsvětí.",
-    "image": "/images/games/hades-2.jpeg"
+    "image": "/images/games/hades-2.webp"
   },
   {
     "slug": "silent-hill-2",
@@ -115,7 +115,7 @@
     "gameMode": "Pro jednoho hráče",
     "platforms": ["PC", "PlayStation 5", "Xbox Series X/S"],
     "description": "Vydej se do mlhou zahaleného města, kde se psychologický horor prolíná s tajemným příběhem.",
-    "image": "/images/games/silent-hill-2.jpeg"
+    "image": "/images/games/silent-hill-2.webp"
   },
   {
     "slug": "ghost-of-tsushima",
@@ -128,7 +128,7 @@
     "gameMode": "Pro jednoho hráče",
     "platforms": ["PlayStation 4", "PlayStation 5", "PC"],
     "description": "Staň se samurajem Jinem Sakaim, braň ostrov Cušima před mongolskou invazí a rozhodni se, co pro tebe znamená čest.",
-    "image": "/images/games/ghost-of-tsushima.jpeg"
+    "image": "/images/games/ghost-of-tsushima.webp"
   },
   {
     "slug": "doom-2016",
@@ -141,7 +141,7 @@
     "gameMode": "Pro jednoho hráče i multiplayer",
     "platforms": ["PC", "PlayStation 4", "Xbox One", "Nintendo Switch"],
     "description": "Probojuj se hordami démonů na Marsu v rychlé akční střílečce plné brutálních soubojů.",
-    "image": "/images/games/doom-2016.jpeg"
+    "image": "/images/games/doom-2016.webp"
   },
   {
     "slug": "doom-eternal",
@@ -154,7 +154,7 @@
     "gameMode": "Pro jednoho hráče i multiplayer",
     "platforms": ["PC", "PlayStation 4", "PlayStation 5", "Xbox One", "Xbox Series X/S", "Nintendo Switch"],
     "description": "Pokračuj v boji proti pekelným armádám. Využívej zbraně, rychlý pohyb a agresivní styl boje.",
-    "image": "/images/games/doom-eternal.jpeg"
+    "image": "/images/games/doom-eternal.webp"
   },
   {
     "slug": "god-of-war-2005",
@@ -167,7 +167,7 @@
     "gameMode": "Pro jednoho hráče",
     "platforms": ["PlayStation 2", "PlayStation 3"],
     "description": "Vydej se s Kratem na cestu řeckou mytologií, kde ho žene touha po pomstě bohům Olympu.",
-    "image": "/images/games/god-of-war-2005.jpeg"
+    "image": "/images/games/god-of-war-2005.webp"
   },
   {
     "slug": "god-of-war-2",
@@ -180,7 +180,7 @@
     "gameMode": "Pro jednoho hráče",
     "platforms": ["PlayStation 2", "PlayStation 3"],
     "description": "Kratos se postaví samotnému Diovi a pokusí se změnit svůj osud s pomocí Titánů.",
-    "image": "/images/games/god-of-war-2.jpeg"
+    "image": "/images/games/god-of-war-2.webp"
   },
   {
     "slug": "god-of-war-chains-of-olympus",
@@ -193,7 +193,7 @@
     "gameMode": "Pro jednoho hráče",
     "platforms": ["PlayStation Portable", "PlayStation 3"],
     "description": "Předehra původní série, ve které Kratos plní úkoly bohů a čelí hrozbě pro celý svět.",
-    "image": "/images/games/god-of-war-chains-of-olympus.jpeg"
+    "image": "/images/games/god-of-war-chains-of-olympus.webp"
   },
   {
     "slug": "god-of-war-3",
@@ -206,7 +206,7 @@
     "gameMode": "Pro jednoho hráče",
     "platforms": ["PlayStation 3", "PlayStation 4"],
     "description": "Kratos zahajuje ničivý útok na Olymp a střetává se s mocnými bohy řeckého panteonu.",
-    "image": "/images/games/god-of-war-3.jpeg"
+    "image": "/images/games/god-of-war-3.webp"
   },
   {
     "slug": "god-of-war-ghost-of-sparta",
@@ -219,7 +219,7 @@
     "gameMode": "Pro jednoho hráče",
     "platforms": ["PlayStation Portable", "PlayStation 3"],
     "description": "Kratos odhaluje tajemství své minulosti a vydává se hledat svého bratra Deima.",
-    "image": "/images/games/god-of-war-ghost-of-sparta.jpeg"
+    "image": "/images/games/god-of-war-ghost-of-sparta.webp"
   },
   {
     "slug": "god-of-war-ascension",
@@ -232,7 +232,7 @@
     "gameMode": "Pro jednoho hráče i multiplayer",
     "platforms": ["PlayStation 3"],
     "description": "Příběh z Kratosovy minulosti sleduje jeho boj za svobodu a střet s bájnými Fúriemi.",
-    "image": "/images/games/god-of-war-ascension.jpeg"
+    "image": "/images/games/god-of-war-ascension.webp"
   },
   {
     "slug": "god-of-war-2018",
@@ -245,7 +245,7 @@
     "gameMode": "Pro jednoho hráče",
     "platforms": ["PlayStation 4", "PC"],
     "description": "Kratos žije v severském světě se svým synem Atreem. Společně se vydávají na nebezpečnou cestu.",
-    "image": "/images/games/god-of-war-2018.jpeg"
+    "image": "/images/games/god-of-war-2018.webp"
   },
   {
     "slug": "god-of-war-ragnarok",
@@ -258,7 +258,7 @@
     "gameMode": "Pro jednoho hráče",
     "platforms": ["PlayStation 4", "PlayStation 5", "PC"],
     "description": "Kratos a Atreus čelí blížícímu se Ragnaröku a rozhodují o osudu devíti světů.",
-    "image": "/images/games/god-of-war-ragnarok.jpeg"
+    "image": "/images/games/god-of-war-ragnarok.webp"
   },
   {
     "slug": "kingdom-come-deliverance",
@@ -271,7 +271,7 @@
     "gameMode": "Pro jednoho hráče",
     "platforms": ["PC", "PlayStation 4", "Xbox One", "Nintendo Switch"],
     "description": "Prožij příběh Jindřicha ze Skalice ve středověkých Čechách, kde rozhodují souboje, příprava i tvoje volby.",
-    "image": "/images/games/kingdom-come-deliverance.jpeg"
+    "image": "/images/games/kingdom-come-deliverance.webp"
   },
   {
     "slug": "assassins-creed-unity",
@@ -284,7 +284,7 @@
     "gameMode": "Pro jednoho hráče i kooperativní multiplayer",
     "platforms": ["PC", "PlayStation 4", "Xbox One"],
     "description": "Prozkoumej Paříž během Velké francouzské revoluce a jako Arno se zapoj do konfliktu asasínů a templářů.",
-    "image": "/images/games/assassins-creed-unity.jpeg"
+    "image": "/images/games/assassins-creed-unity.webp"
   },
   {
     "slug": "assassins-creed-black-flag",
@@ -297,7 +297,7 @@
     "gameMode": "Pro jednoho hráče i multiplayer",
     "platforms": ["PC", "PlayStation 3", "PlayStation 4", "Xbox 360", "Xbox One", "Wii U", "Nintendo Switch"],
     "description": "Staň se pirátem Edwardem Kenwayem, prozkoumávej Karibik, vylepšuj loď a hledej poklady.",
-    "image": "/images/games/assassins-creed-black-flag.jpeg"
+    "image": "/images/games/assassins-creed-black-flag.webp"
   },
   {
     "slug": "assassins-creed-origins",
@@ -310,6 +310,6 @@
     "gameMode": "Pro jednoho hráče",
     "platforms": ["PC", "PlayStation 4", "Xbox One"],
     "description": "Vydej se do starověkého Egypta a sleduj příběh Bayeka při zrodu bratrstva asasínů.",
-    "image": "/images/games/assassins-creed-origins.jpeg"
+    "image": "/images/games/assassins-creed-origins.webp"
   }
 ]
